@@ -10,8 +10,8 @@ python = ">=3.11,<3.13"
 ipykernel = "^6.25.2"
 numpy = "^1.26.1"
 pandas = "^2.1.1"
-tqdm = "^4.66.1"
-black = {extras = ["jupyter"], version = "^23.10.0"}
+tqdm = "^4.66.3"
+black = {extras = ["jupyter"], version = "^24.3.0"}
 line-profiler = "^4.1.1"
 scipy = "^1.11.3"
 numba = "^0.58.1"
